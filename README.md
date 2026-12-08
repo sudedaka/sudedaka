@@ -30,17 +30,5 @@
 - Corporate websites with **React & Tailwind CSS** (freelance and university software club)
 - A **blockchain-based medical data access system** with Dockerized backend services and REST APIs (graduation project)
 - Desktop apps with **Java/JavaFX** and **C#** (book management, RFID access tracking)
-
----
-
-## 📊 GitHub Stats:
-<table>
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=sudedaka&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true" />
-    </td>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudedaka&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact" />
-    </td>
   </tr>
 </table>
